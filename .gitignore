@@ -206,6 +206,9 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# JB
+.idea/
+
 # Project
 model/vosk-model-de-0.21/
 model/vosk-model-small-de-0.15/
