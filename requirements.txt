@@ -1,0 +1,4 @@
+unidecode
+pyaudio
+vosk
+perplexityai
